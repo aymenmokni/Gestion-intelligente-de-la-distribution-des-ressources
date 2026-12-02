@@ -1,0 +1,11 @@
+STATISTIQUES DATA CENTER
+Nombre de ressources : 4
+Nombre de clients : 0
+Demandes en attente : 0
+Distributions enregistrees : 0
+
+ETAT DES RESSOURCES
+CPU ; Totale : 128.00 ; Utilisee : 40.00 ; Disponible : 88.00 ; Taux : 31.25%
+RAM ; Totale : 512.00 ; Utilisee : 200.00 ; Disponible : 312.00 ; Taux : 39.06%
+Stockage ; Totale : 100.00 ; Utilisee : 35.00 ; Disponible : 65.00 ; Taux : 35.00%
+0 ; Totale : 0.00 ; Utilisee : 0.00 ; Disponible : 0.00 ; Taux : 0.00%
